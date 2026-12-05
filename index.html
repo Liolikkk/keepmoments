@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeepMoments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайту з Checkbox Hack -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="KeepMoments Logo" class="logo-img">
+        <span class="logo-text">KeepMoments</span>
+      </a>
+      
+      <!-- Прихований чекбокс-перемикач -->
+      <input type="checkbox" id="burger-toggle" class="burger-checkbox">
+
+      <!-- Кнопка-іконка -->
+      <label for="burger-toggle" class="burger-btn" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Навігація -->
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#about" class="nav-link">Про нас</a></li>
+          <li class="nav-item"><a href="#tours" class="nav-link">Тури</a></li>
+          <li class="nav-item"><a href="#booking" class="nav-link">Бронювання</a></li>
+          <li class="nav-item"><a href="#contacts" class="nav-link">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Головний вміст сторінки -->
+  <main>
+    <!-- Головна секція (Hero) -->
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Твої <span class="highlight">незабутні враження</span> починаються тут!
+          </h1>
+          <p class="hero-description">
+            Ми — туристичне агентство, яке перетворює звичайну відпустку на незабутню пригоду.
+          </p>
+          <a href="#booking" class="btn-primary ui-btn">Забронювати</a>
+        </div>
+        
+        <div class="hero-footer-text">
+          KeepMoments чекає на тебе!
+        </div>
+      </div>
+    </section>
+
+    <!-- Пошук та Популярні напрямки  -->
+    <section class="tours" id="tours">
+      <div class="container">
+        
+        <!-- Форма пошуку -->
+        <div class="search-block">
+          <h2 class="section-title">Знайди свою наступну подорож</h2>
+          <p class="section-subtitle">Готельні пакети, авіаквитки та екскурсії в одному місці</p>
+          
+          <form class="search-form">
+            <input type="text" placeholder="Куди летимо?" class="search-input">
+            <input type="date" value="2026-11-22" class="search-input search-date">
+            <button type="submit" class="btn-search ui-btn">Шукати</button>
+          </form>
+        </div>
+
+        <!-- Популярні напрямки (3 пакетні пропозиції з фото) -->
+        <div class="destinations-block">
+          <h2 class="section-title">Популярні напрямки</h2>
+          <p class="section-subtitle">Оберіть країну подорожі — у вартість кожного пакета вже включено переліт, проживання та страхування</p>
+          
+          <div class="cards-grid">
+            
+            <!-- Картка 1: Венеція, Італія -->
+            <article class="card">
+              <div class="card-media">
+                <img src="images/venice.jpg" alt="Венеція, Італія" class="card-img">
+              </div>
+              <div class="card-content">
+                <span class="card-country">Італія • 6 днів / 5 ночей</span>
+                <h3 class="card-title">Венеція</h3>
+                <div class="card-price">17 000 <span class="card-currency">грн</span></div>
+
+                <ul class="card-features">
+                  <li class="card-feature-item">Прямий авіапереліт з багажем</li>
+                  <li class="card-feature-item">Готель 4★ біля Гранд-каналу (сніданки)</li>
+                  <li class="card-feature-item">Оглядова екскурсія площею Сан-Марко</li>
+                  <li class="card-feature-item">Медичне страхування та трансфер</li>
+                </ul>
+
+                <a href="#booking" class="ui-btn ui-btn--outline card-btn" data-tour="venice">Забронювати</a>
+              </div>
+            </article>
+
+            <!-- Картка 2: Барселона, Іспанія (Виділений хіт) -->
+            <article class="card card--featured">
+              <span class="card-badge">Найпопулярніший</span>
+              <div class="card-media">
+                <img src="images/barcelona.jpg" alt="Барселона, Іспанія" class="card-img">
+              </div>
+              <div class="card-content">
+                <span class="card-country">Іспанія • 7 днів / 6 ночей</span>
+                <h3 class="card-title">Барселона</h3>
+                <div class="card-price">25 000 <span class="card-currency">грн</span></div>
+
+                <ul class="card-features">
+                  <li class="card-feature-item">Авіапереліт + пріоритетна посадка</li>
+                  <li class="card-feature-item">Готель 4★ біля узбережжя (сніданок + вечеря)</li>
+                  <li class="card-feature-item">Екскурсія шедеврами Гауді та Саграда Фамілія</li>
+                  <li class="card-feature-item">Індивідуальний трансфер та повна страховка</li>
+                </ul>
+
+                <a href="#booking" class="ui-btn ui-btn--accent card-btn" data-tour="barcelona">Забронювати</a>
+              </div>
+            </article>
+
+            <!-- Картка 3: Санторіні, Греція -->
+            <article class="card">
+              <div class="card-media">
+                <img src="images/santorini.jpg" alt="Санторіні, Греція" class="card-img">
+              </div>
+              <div class="card-content">
+                <span class="card-country">Греція • 6 днів / 5 ночей</span>
+                <h3 class="card-title">Санторіні</h3>
+                <div class="card-price">22 000 <span class="card-currency">грн</span></div>
+
+                <ul class="card-features">
+                  <li class="card-feature-item">Авіапереліт та поромний трансфер</li>
+                  <li class="card-feature-item">Бутік-готель 4★ з видом на кальдеру</li>
+                  <li class="card-feature-item">Морська прогулянка на заході сонця в Ії</li>
+                  <li class="card-feature-item">Туристичне страхування 24/7</li>
+                </ul>
+
+                <a href="#booking" class="ui-btn ui-btn--outline card-btn" data-tour="santorini">Забронювати</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Секція "Найближчі тури"  -->
+    <section class="upcoming-tours">
+      <div class="container">
+        <h2 class="section-title">Найближчі тури</h2>
+        <p class="section-subtitle">Гарантовані виїзди на найближчі дати за спеціальною ціною</p>
+        
+        <div class="upcoming-grid">
+          
+          <article class="upcoming-card">
+            <img src="images/budapest.jpg" alt="Будапешт, Угорщина" class="upcoming-img">
+            <div class="upcoming-badge badge-right">
+              <div class="badge-info">
+                <span class="badge-title">Будапешт, Угорщина</span>
+                <span class="badge-price">10 000 грн</span>
+              </div>
+              <a href="#booking" class="ui-btn ui-btn--dark badge-btn" data-tour="budapest">Обрати</a>
+            </div>
+          </article>
+
+          <article class="upcoming-card">
+            <img src="images/rome.jpg" alt="Рим, Італія" class="upcoming-img">
+            <div class="upcoming-badge badge-left">
+              <div class="badge-info">
+                <span class="badge-title">Рим, Італія</span>
+                <span class="badge-price">12 000 грн</span>
+              </div>
+              <a href="#booking" class="ui-btn ui-btn--dark badge-btn" data-tour="rome">Обрати</a>
+            </div>
+          </article>
+
+          <article class="upcoming-card">
+            <img src="images/como.jpg" alt="о.Комо, Італія" class="upcoming-img">
+            <div class="upcoming-badge badge-right">
+              <div class="badge-info">
+                <span class="badge-title">о.Комо, Італія</span>
+                <span class="badge-price">22 000 грн</span>
+              </div>
+              <a href="#booking" class="ui-btn ui-btn--dark badge-btn" data-tour="como">Обрати</a>
+            </div>
+          </article>
+
+          <article class="upcoming-card">
+            <img src="images/paris.jpg" alt="Париж, Франція" class="upcoming-img">
+            <div class="upcoming-badge badge-left">
+              <div class="badge-info">
+                <span class="badge-title">Париж, Франція</span>
+                <span class="badge-price">17 000 грн</span>
+              </div>
+              <a href="#booking" class="ui-btn ui-btn--dark badge-btn" data-tour="paris">Обрати</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Про нас -->
+    <section class="about" id="about">
+      <video autoplay muted loop playsinline class="about-bg-video">
+        <source src="video/video.mp4" type="video/mp4">
+        Ваш браузер не підтримує тег video.
+      </video>
+
+      <div class="about-overlay"></div>
+
+      <div class="container about-container">
+        <h2 class="section-title">Про нас</h2>
+        
+        <div class="about-content">
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">+10</span>
+              <span class="stat-text">років на ринку</span>
+            </div>
+            
+            <div class="stat-item">
+              <span class="stat-number">+12000</span>
+              <span class="stat-text">щасливих туристів</span>
+            </div>
+            
+            <div class="stat-item">
+              <span class="stat-number">+450</span>
+              <span class="stat-text">організованих турів</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Відгуки -->
+    <section class="reviews">
+      <div class="container">
+        <h2 class="section-title">Відгуки</h2>
+        
+        <div class="reviews-grid">
+          
+          <article class="review-card">
+            <div class="review-header">
+              <div class="review-user">
+                <h3 class="review-name">Наталія</h3>
+                <span class="review-date">12.07.2026</span>
+              </div>
+              <img src="images/user1.jpg" alt="Наталія" class="review-avatar">
+            </div>
+            <p class="review-text">
+              Щиро дякуємо за незабутню відпустку! Наш менеджер швидко знайшов ідеальний готель, який відповідав нашому бюджету до кожної деталі. Все пройшло гладко, і всі документи були підготовлені вчасно. Ми відчували повну підтримку протягом усієї поїздки і обов'язково забронюємо у вас знову!
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-header">
+              <div class="review-user">
+                <h3 class="review-name">Андрій</h3>
+                <span class="review-date">09.05.2026</span>
+              </div>
+              <img src="images/user2.jpg" alt="Андрій" class="review-avatar">
+            </div>
+            <p class="review-text">
+              Безперечно, найкраще туристичне агентство, послугами якого ми коли-небудь користувалися! Бронювання пройшло абсолютно без стресу. Подорож перевершила всі наші очікування, а сервіс був справді першокласним. Настійно рекомендую їх усім, хто планує поїздку!
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Секція "Бронювання та розклад турів"  -->
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <h2 class="section-title">Бронювання та розклад виїздів</h2>
+        <p class="section-subtitle">Залиште заявку на підбір туру або оберіть доступну дату з таблиці</p>
+
+        <div class="booking-layout">
+          
+          <!-- FORMSPREE -->
+          <form class="booking-form" action="https://formspree.io/f/xnpdoqle" method="POST">
+            <input type="hidden" name="_subject" value="🔥 Нове бронювання у KeepMoments!">
+            
+            <fieldset class="form-group">
+              <legend class="form-legend">Ваші контактні дані</legend>
+
+              <div class="form-row">
+                <label class="form-label" for="client-name">Ім'я *</label>
+                <input 
+                  class="form-field" 
+                  type="text" 
+                  id="client-name" 
+                  name="name" 
+                  placeholder="Олександр" 
+                  minlength="2"
+                  required>
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="client-phone">Телефон *</label>
+                <input 
+                  class="form-field" 
+                  type="tel" 
+                  id="client-phone" 
+                  name="phone" 
+                  placeholder="+380 97 000 00 00" 
+                  pattern="^\+?[0-9\s\-\(\)]{10,18}$"
+                  required>
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="client-email">Email *</label>
+                <input 
+                  class="form-field" 
+                  type="email" 
+                  id="client-email" 
+                  name="email" 
+                  placeholder="example@gmail.com" 
+                  required>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Параметри подорожі</legend>
+
+              <div class="form-row-split">
+                <div class="form-row">
+                  <label class="form-label" for="tour-direction">Напрямок *</label>
+                  <select class="form-field" id="tour-direction" name="direction" required>
+                    <option value="" disabled selected>Оберіть тур...</option>
+                    <option value="venice">Венеція (17 000 грн)</option>
+                    <option value="barcelona">Барселона (25 000 грн)</option>
+                    <option value="santorini">Санторіні (22 000 грн)</option>
+                    <option value="budapest">Будапешт (10 000 грн)</option>
+                    <option value="rome">Рим (12 000 грн)</option>
+                    <option value="como">о. Комо (22 000 грн)</option>
+                    <option value="paris">Париж (17 000 грн)</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <label class="form-label" for="tour-date">Бажана дата *</label>
+                  <input 
+                    class="form-field" 
+                    type="date" 
+                    id="tour-date" 
+                    name="date" 
+                    value="2026-11-22" 
+                    required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <span class="form-label">Тип транспорту:</span>
+                <div class="radio-group">
+                  <label class="radio-label" for="transport-plane">
+                    <input type="radio" id="transport-plane" name="transport" value="plane" checked>
+                    Авіапереліт
+                  </label>
+                  <label class="radio-label" for="transport-bus">
+                    <input type="radio" id="transport-bus" name="transport" value="bus">
+                    Автобусний тур
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="client-message">Повідомлення / побажання</label>
+                <textarea 
+                  class="form-field form-textarea" 
+                  id="client-message" 
+                  name="message" 
+                  rows="3" 
+                  placeholder="Вкажіть кількість дорослих, дітей або побажання до готелю..."></textarea>
+              </div>
+            </fieldset>
+
+            <div class="form-row checkbox-row">
+              <input type="checkbox" id="privacy-agree" name="agree" required>
+              <label for="privacy-agree">Погоджуюся на обробку персональних даних *</label>
+            </div>
+
+            <button class="btn-primary ui-btn form-submit" type="submit">Записатися на тур</button>
+          </form>
+
+          <!-- 2. АДАПТИВНА ТАБЛИЦЯ РОЗКЛАДУ -->
+          <div class="schedule-block">
+            <h3 class="schedule-title">Графік найближчих груп</h3>
+            
+            <div class="table-wrapper">
+              <table class="tours-table">
+                <thead>
+                  <tr>
+                    <th>Напрямок</th>
+                    <th>Дата виїзду</th>
+                    <th>Тривалість</th>
+                    <th>Вартість</th>
+                    <th>Місця</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Будапешт, Угорщина</td>
+                    <td>28.11.2026</td>
+                    <td>4 дні</td>
+                    <td><strong>10 000 грн</strong></td>
+                    <td><span class="status-badge available">Є 6 місць</span></td>
+                  </tr>
+                  <tr>
+                    <td>Рим, Італія</td>
+                    <td>05.12.2026</td>
+                    <td>5 днів</td>
+                    <td><strong>12 000 грн</strong></td>
+                    <td><span class="status-badge available">Є 4 місця</span></td>
+                  </tr>
+                  <tr>
+                    <td>Венеція, Італія</td>
+                    <td>12.12.2026</td>
+                    <td>6 днів</td>
+                    <td><strong>17 000 грн</strong></td>
+                    <td><span class="status-badge few">Залишилось 2</span></td>
+                  </tr>
+                  <tr>
+                    <td>Париж, Франція</td>
+                    <td>19.12.2026</td>
+                    <td>5 днів</td>
+                    <td><strong>17 000 грн</strong></td>
+                    <td><span class="status-badge available">Є 8 місць</span></td>
+                  </tr>
+                  <tr>
+                    <td>Барселона, Іспанія</td>
+                    <td>26.12.2026</td>
+                    <td>7 днів</td>
+                    <td><strong>25 000 грн</strong></td>
+                    <td><span class="status-badge full">Місць немає</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <div class="container footer-container">
+      
+      <div class="footer-column">
+        <div class="footer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <h3 class="footer-title">Контакти</h3>
+        <p class="footer-text">Phone number: <a href="tel:+380972327274">+380 97 232 727 4</a></p>
+        <p class="footer-text">Gmail: <a href="mailto:keepmoments@gmail.com">keepmoments@gmail.com</a></p>
+        <p class="footer-text">Telegram: <a href="https://t.me/keepmoments" target="_blank">keepmoments</a></p>
+        <p class="footer-text">Instagram: <a href="https://instagram.com/keepmoments" target="_blank">keepmoments</a></p>
+      </div>
+
+      <div class="footer-column">
+        <div class="footer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+          </svg>
+        </div>
+        <h3 class="footer-title">Графік роботи</h3>
+        <p class="footer-text">Пн-Пт з 09:00 до 18:00</p>
+        <p class="footer-text">Сб з 11:00 до 16:00</p>
+        <p class="footer-text">Нд вихідний</p>
+      </div>
+
+      <div class="footer-column">
+        <div class="footer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5-2.5z"/>
+          </svg>
+        </div>
+        <h3 class="footer-title">Адреса</h3>
+        <p class="footer-text">79005, Україна, м. Львів,</p>
+        <p class="footer-text">вул. Антоновича 120,</p>
+        <p class="footer-text">"Vertycal" (10 поверх)</p>
+        <p class="footer-text">ПП Агенція подорожей «Keepmoments»</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Автоматичний вибір туру у формі при кліку на картку -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tourSelect = document.getElementById('tour-direction');
+      const tourButtons = document.querySelectorAll('[data-tour]');
+
+      tourButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const selectedTour = button.getAttribute('data-tour');
+          if (tourSelect && selectedTour) {
+            tourSelect.value = selectedTour;
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
